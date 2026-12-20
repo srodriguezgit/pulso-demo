@@ -1,0 +1,25 @@
+# Entorno de desarrollo
+node_modules/
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Fotografias originales optimizadas a WebP
+assets/ruido-photo.jpg
+assets/nudo-photo.jpg
+assets/trama-photo.jpg
+
+# Documentacion de actualizaciones anteriores
+LEEME.txt
+LEEME-actualizacion-final.md
+LEEME-rendimiento.md

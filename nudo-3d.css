@@ -1,0 +1,38 @@
+/* NUDO — estudio de producto / mejora progresiva WebGL */
+.pack-stage .nudo-renderer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  opacity: 0;
+}
+.pack-stage[data-renderer="webgl"] .nudo-renderer { opacity: 1; }
+.pack-stage[data-renderer="webgl"] .pack-object,
+.pack-stage[data-renderer="webgl"] .pack-floor { visibility: hidden; }
+.pack-stage[data-renderer="webgl"] {
+  background: radial-gradient(ellipse at 40% 24%, #e5d9ee, #b6a6c9 60%, #93829f);
+}
+.pack-stage[data-renderer="webgl"][data-light-mode="side"] {
+  background: radial-gradient(ellipse at 13% 25%, #f2dcc0, #a18b9a 55%, #655770);
+}
+.pack-stage .pack-stage-note {
+  z-index: 2;
+  left: 16px;
+  right: 16px;
+  color: #fff;
+  text-shadow: 0 1px 4px #261c37;
+  pointer-events: none;
+}
+.pack-stage[data-renderer="webgl"] .pack-stage-note {
+  color: #2e2337;
+  text-shadow: none;
+}
+.pack-stage[data-renderer="webgl"][data-light-mode="side"] .pack-stage-note {
+  color: #fff;
+  text-shadow: 0 1px 3px #352638;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pack-stage { transition: none; }
+}
